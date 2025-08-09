@@ -1,0 +1,22 @@
+# Core
+pandas
+numpy
+scikit-learn
+xgboost
+joblib
+
+# Explainability & monitoring
+shap
+evidently
+
+# API
+fastapi
+uvicorn
+pydantic
+python-dotenv
+
+# Tracking
+mlflow
+
+# Misc
+matplotlib
